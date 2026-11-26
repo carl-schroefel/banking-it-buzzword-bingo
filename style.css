@@ -232,6 +232,135 @@ footer {
 
 /* MOBILE */
 
+/* BINGO CELEBRATION */
+
+.bingo-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+
+  background:
+    rgba(13, 17, 23, 0.88);
+
+  backdrop-filter:
+    blur(8px);
+
+  z-index:
+    1000;
+}
+
+.bingo-overlay.show {
+  display: flex;
+}
+
+.bingo-message {
+  width: min(600px, 100%);
+
+  padding:
+    48px 32px;
+
+  text-align:
+    center;
+
+  background:
+    #161b22;
+
+  border:
+    1px solid
+    var(--cyan);
+
+  border-radius:
+    12px;
+
+  box-shadow:
+    0 0 80px
+    rgba(56, 189, 248, 0.25);
+}
+
+.bingo-message strong {
+  display:
+    block;
+
+  margin:
+    12px 0;
+
+  color:
+    var(--cyan);
+
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    monospace;
+
+  font-size:
+    clamp(54px, 12vw, 100px);
+
+  letter-spacing:
+    0.05em;
+}
+
+.bingo-message span {
+  display:
+    block;
+}
+
+.bingo-terminal {
+  color:
+    var(--green);
+
+  font-family:
+    "SFMono-Regular",
+    Consolas,
+    monospace;
+
+  font-size:
+    13px;
+
+  letter-spacing:
+    0.12em;
+}
+
+#continue {
+  margin-top:
+    28px;
+
+  padding:
+    10px 24px;
+
+  background:
+    transparent;
+
+  color:
+    var(--cyan);
+
+  border:
+    1px solid
+    var(--cyan);
+
+  border-radius:
+    6px;
+
+  cursor:
+    pointer;
+}
+
+#continue:hover {
+  background:
+    rgba(56, 189, 248, 0.1);
+}
+
+body.bingo-win
+.bingo-grid button.selected {
+  box-shadow:
+    0 0 18px
+    rgba(56, 189, 248, 0.2);
+}
+
 @media (max-width: 600px) {
 
   .container {
