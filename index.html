@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,8 +24,10 @@
       </p>
     </header>
 
-    <section class="bingo-grid" id="bingo-grid">
-      
+    <section
+      class="bingo-grid"
+      id="bingo-grid"
+      aria-label="Banking IT Buzzword Bingo">
     </section>
 
     <section class="controls">
@@ -33,9 +36,9 @@
         Select the buzzwords you've heard.
       </p>
 
-     <button id="reset">
-  New Card
-</button>
+      <button id="reset" type="button">
+        New Card
+      </button>
 
     </section>
 
@@ -43,18 +46,41 @@
       Banking × Technology · Carl Schroefel
     </footer>
 
-<div id="bingo-overlay" class="bingo-overlay">
-  <div class="bingo-message">
-    <span class="bingo-terminal">ACHIEVEMENT UNLOCKED</span>
-    <strong>BINGO!</strong>
-    <span>You survived another week in Banking IT.</span>
-    <button id="continue">Continue</button>
-  </div>
-</div>
-    
   </main>
+
+  <div
+    id="bingo-overlay"
+    class="bingo-overlay"
+    aria-hidden="true">
+
+    <div
+      class="bingo-message"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="bingo-title">
+
+      <span class="bingo-terminal">
+        ACHIEVEMENT UNLOCKED
+      </span>
+
+      <strong id="bingo-title">
+        BINGO!
+      </strong>
+
+      <span>
+        You survived another week in Banking IT.
+      </span>
+
+      <button id="continue" type="button">
+        Continue
+      </button>
+
+    </div>
+
+  </div>
 
   <script src="script.js"></script>
 
 </body>
+
 </html>
