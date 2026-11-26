@@ -23,38 +23,8 @@
       </p>
     </header>
 
-    <section class="bingo-grid">
-
-      <button>DORA</button>
-      <button>Cloud</button>
-      <button>GenAI</button>
-      <button>Kafka</button>
-      <button>Legacy</button>
-
-      <button>BCBS 239</button>
-      <button>API</button>
-      <button>DevOps</button>
-      <button>IAM</button>
-      <button>Zero Trust</button>
-
-      <button>Kubernetes</button>
-      <button>Data Mesh</button>
-      <button class="free">FREE</button>
-      <button>Azure</button>
-      <button>ISO 20022</button>
-
-      <button>Instant Payments</button>
-      <button>Microservices</button>
-      <button>AWS</button>
-      <button>SIEM</button>
-      <button>Databricks</button>
-
-      <button>Python</button>
-      <button>PAM</button>
-      <button>DevSecOps</button>
-      <button>AI Governance</button>
-      <button>Operational Resilience</button>
-
+    <section class="bingo-grid" id="bingo-grid">
+      
     </section>
 
     <section class="controls">
@@ -63,9 +33,9 @@
         Select the buzzwords you've heard.
       </p>
 
-      <button id="reset">
-        Reset Bingo
-      </button>
+     <button id="reset">
+  New Card
+</button>
 
     </section>
 
@@ -73,6 +43,15 @@
       Banking × Technology · Carl Schroefel
     </footer>
 
+<div id="bingo-overlay" class="bingo-overlay">
+  <div class="bingo-message">
+    <span class="bingo-terminal">ACHIEVEMENT UNLOCKED</span>
+    <strong>BINGO!</strong>
+    <span>You survived another week in Banking IT.</span>
+    <button id="continue">Continue</button>
+  </div>
+</div>
+    
   </main>
 
   <script src="script.js"></script>
